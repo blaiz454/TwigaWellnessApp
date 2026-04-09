@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Start_Alert">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:background="#D84315">
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10sp"
+            android:background="#4E1ED5"
+            android:padding="10dp"
+            android:text="Start Exercise"
+            android:textAlignment="center"
+            android:textColor="#F6F6F6"
+            android:textSize="30sp"
+            android:textStyle="bold" />
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="227dp"
+            android:layout_marginTop="10dp"
+            android:scaleType="centerCrop"
+            android:src="@drawable/exercise"/>
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="22sp"
+            android:textColor="#000000"
+            android:text="- Cardio: brisk walking, jogging, cycling.\n- Strength: bodyweight moves like squats, push-ups, and plank.\n- Mobility: light stretching\n\n- 5 min warm-up (walk + arm circles)
+10–15 min workout\n- Squats ×10
+\n- Push-ups ×5–10 (knees if needed)
+\n- Plank ×20–30 sec
+\n- Repeat 2–3 rounds
+\n- 5 min cool-down stretch"/>
+
+
+
+
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

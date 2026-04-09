@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Nutrition_Advice">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:background="#39D3E2">
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10sp"
+        android:background="#FF8F00"
+        android:padding="10dp"
+        android:text="Nutritional Advice"
+        android:textAlignment="center"
+        android:textColor="#000000"
+        android:textSize="30sp"
+        android:textStyle="bold"/>
+
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="216dp"
+            android:scaleType="centerCrop"
+            android:src="@drawable/nutrition"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="378dp"
+            android:textColor="#000000"
+            android:textSize="20sp"
+            android:text="Half your plate: vegetables (greens, carrots, tomatoes)\n-
+Quarter: protein (eggs, beans, chicken, fish)\n
+\n- Quarter: carbs (rice, ugali, potatoes, whole grains)"/>
+
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>
